@@ -1,0 +1,47 @@
+product_id,product_name,category,sub_category,brand,cost_price
+PROD_101,Wireless Headphones Pro,Electronics,Audio,SoundMax,1800
+PROD_102,Bluetooth Speaker Mini,Electronics,Audio,SoundMax,1200
+PROD_103,Sports Earbuds,Electronics,Audio,BassKing,899
+PROD_104,Smartphone X12,Electronics,Mobiles,TechBrand,15000
+PROD_105,Smartphone Y11,Electronics,Mobiles,TechBrand,12000
+PROD_106,Phone Case Premium,Electronics,Accessories,PhonePlus,299
+PROD_107,Screen Guard Tempered,Electronics,Accessories,PhonePlus,99
+PROD_108,Power Bank 10000mAh,Electronics,Accessories,MobileX,899
+PROD_201,Running Shoes Sport,Fashion,Footwear,ActiveFit,900
+PROD_202,Casual Sneakers,Fashion,Footwear,WalkEasy,700
+PROD_203,Formal Shoes Brown,Fashion,Footwear,ShoeMart,1200
+PROD_204,Sports Sandals,Fashion,Footwear,ActiveFit,499
+PROD_205,Cotton T-Shirt Blue,Fashion,Clothing,StyleHub,350
+PROD_206,Slim Fit Jeans,Fashion,Clothing,StyleHub,899
+PROD_207,Formal Shirt White,Fashion,Clothing,TrendyWear,599
+PROD_208,Casual Hoodie,Fashion,Clothing,StyleHub,799
+PROD_209,Women's Dress,Fashion,Clothing,FashionX,1299
+PROD_210,Kids T-Shirt Set,Fashion,Clothing,TrendyWear,399
+PROD_301,Steel Water Bottle,Home & Kitchen,Drinkware,EcoLife,180
+PROD_302,Coffee Mug Set (4 pcs),Home & Kitchen,Drinkware,DrinkSmart,250
+PROD_303,Thermos Flask 1L,Home & Kitchen,Drinkware,HydroMax,399
+PROD_304,Non-stick Frying Pan,Home & Kitchen,Cookware,KitchenPro,450
+PROD_305,Pressure Cooker 3L,Home & Kitchen,Cookware,CookWell,899
+PROD_306,Stainless Steel Kadai,Home & Kitchen,Cookware,KitchenPro,599
+PROD_307,Microwave Safe Bowls Set,Home & Kitchen,Cookware,HomeChef,399
+PROD_308,Table Lamp,Home & Kitchen,Decor,HomeStyle,599
+PROD_309,Wall Clock,Home & Kitchen,Decor,HomeStyle,799
+PROD_401,Face Cream SPF 30,Beauty,Skincare,GlowUp,299
+PROD_402,Face Wash,Beauty,Skincare,GlowUp,199
+PROD_403,Vitamin C Serum,Beauty,Skincare,SkinCare,349
+PROD_404,Hair Serum,Beauty,Haircare,BeautyFirst,349
+PROD_405,Shampoo,Beauty,Haircare,BeautyFirst,249
+PROD_406,Conditioner,Beauty,Haircare,BeautyFirst,249
+PROD_501,Mystery Novel,Books,Fiction,ReadWell,199
+PROD_502,Science Fiction Book,Books,Fiction,ReadWell,249
+PROD_503,Romance Novel,Books,Fiction,PageTurner,179
+PROD_504,Self Help Book,Books,Non-Fiction,BookHub,299
+PROD_505,Business Strategy,Books,Non-Fiction,BookHub,399
+PROD_506,Cookbook,Books,Non-Fiction,ReadWell,349
+PROD_601,Yoga Mat,Sports,Fitness,FitLife,399
+PROD_602,Dumbbells 5kg Pair,Sports,Fitness,GymPro,899
+PROD_603,Resistance Bands Set,Sports,Fitness,ActiveGear,299
+PROD_604,Skipping Rope,Sports,Fitness,FitLife,99
+PROD_605,Badminton Racquet,Sports,Outdoor,SportsPro,599
+PROD_606,Cricket Bat,Sports,Outdoor,SportsPro,899
+PROD_607,Football,Sports,Outdoor,ActiveGear,399
